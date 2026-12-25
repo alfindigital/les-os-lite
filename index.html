@@ -1,0 +1,17 @@
+﻿<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les OS Lite · Agenda guru privat</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1040px;padding:24px;background:#f6f5ed;color:#163e37;font:16px/1.55 system-ui}header,section,form,article,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,article{justify-content:space-between}header{border-bottom:1px solid #ccd5cc;padding-bottom:18px}strong{font-size:21px}h1{font: bold clamp(36px,6vw,62px) Georgia;margin:32px 0 12px}h2{margin:26px 0 12px}button,input,select,textarea,a{font:inherit;border-radius:10px;border:1px solid #bdccc3;padding:10px 14px;max-width:100%;background:white;color:inherit}button,a{cursor:pointer;font-weight:600}button:hover,a:hover{background:#dcf7c2}.primary,form button{background:#15574c;color:white}.primary:hover,form button:hover{background:#267363}section,article,form,dialog{padding:20px;border:1px solid #dfe3d9;background:white;border-radius:18px;margin:10px 0}section{background:#144c42;color:white;justify-content:space-around}section b{display:block;color:#ddf99d;font-size:32px}article div{flex:1;min-width:165px;overflow-wrap:anywhere}small,label{display:block;font-size:14px}input,select{display:block;width:100%;margin-top:4px}label{flex:1;min-width:140px}form{align-items:end}dialog{margin:auto;width:min(480px,94vw);color:inherit}dialog::backdrop{background:#123d3780}textarea{width:100%;height:180px}footer{margin-top:36px}#banner{background:#ffe5ad;padding:12px;border-radius:12px}a{display:inline-block}summary{cursor:pointer;font-weight:bold;padding:10px 0}time{font-weight:bold}button:disabled{opacity:.5;cursor:default}@media(max-width:560px){body{padding:14px}article div,form label{flex-basis:100%}section{justify-content:space-between;padding:14px;font-size:13px}}
+</style>
+<header><strong>▦ &nbsp; Les OS Lite</strong><button id="mode"></button></header>
+<p id="banner">Contoh fiktif · Perubahan demo hilang saat keluar.</p>
+<h1>Agenda les</h1><section id="stats"></section>
+<form id="lesson"><label>Murid<select id="student" required></select></label><label>Tanggal<input id="day" type="date" required></label><label>Jam<input id="hour" type="time" required value="16:00"></label><button>+ Jadwalkan</button></form>
+<div id="agenda"></div>
+<h2>Paket murid</h2>
+<details id="add"><summary>+ Tambah murid</summary><form id="person"><label>Nama samaran<input id="alias" maxlength="40" required></label><label>Pelajaran<input id="subject" maxlength="40" required></label><label>Jumlah sesi<input id="quota" type="number" min="1" max="999" required value="8"></label><label>Harga paket (Rp)<input id="price" type="number" min="0" max="999999999" required></label><button>Simpan</button></form></details>
+<div id="people"></div>
+<footer><button id="backup">Unduh cadangan</button><button id="restore">Pulihkan data</button><input type="file" accept=".json" id="file" hidden style="display:none"></footer>
+<p>Data pribadi hanya di browser ini, tanpa enkripsi atau sinkronisasi. Gunakan nama samaran dan simpan cadangan dengan aman.</p>
+<dialog id="draft"><strong>Draf tagihan</strong><p>Periksa teks sebelum memilih penerima. Pesan hanya terkirim jika Anda mengirimnya di WhatsApp.</p><textarea id="message"></textarea><button onclick="this.closest('dialog').close()">Tutup</button> <a id="wa" target="_blank" rel="noreferrer">Buka WhatsApp</a></dialog>
+<script src="app.js"></script></html>
