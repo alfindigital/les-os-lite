@@ -1,6 +1,6 @@
 ﻿# Les OS Lite
 
-[Demo fiktif](https://alfin.is-a.dev/les-os-lite/?demo) untuk guru privat. MIT.
+[Demo fiktif](https://kelolales.web.id/?demo) untuk guru privat. MIT.
 
 Pilih Mulai data pribadi, tambah murid dengan nama samaran, lalu jadwalkan sesi. Hanya Hadir mengurangi paket. Batal membebaskan jam. Perpanjang menambah satu paket yang sama ketika habis. Bentrok diperiksa pada jam mulai yang sama. Harga per paket dalam rupiah.
 
